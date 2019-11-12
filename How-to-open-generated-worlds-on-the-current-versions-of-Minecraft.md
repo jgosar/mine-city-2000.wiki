@@ -1,10 +1,10 @@
 Unfortunately, since this project was started quite some time ago (2014), it only generates Minecraft Java Edition worlds.
 I currently don't have the time to change the inner workings of the project in order to support Minecraft for Windows 10.
 However it is possible to transform the generated world into a Minecraft for Windows 10 world using the method described here:
-`https://www.youtube.com/watch?v=LcqD1FPcF5o`
+[Convert Java Minecraft worlds to Bedrock with MCCTool Chest Tutorial](https://www.youtube.com/watch?v=LcqD1FPcF5o)
 
 The steps that I followed were:
-* Download the converter from here: `http://mcctoolchest.com/Download`
+* Download the converter from here: [Download - MCC Toolchest](http://mcctoolchest.com/Download)
 * Create two disposable worlds in Minecraft for Windows 10: test1 and test2
 * Open the world test1 in MCC ToolChest
 * In the app menu go to Tools>Convert>To Bedrock
