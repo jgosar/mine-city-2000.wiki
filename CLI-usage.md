@@ -2,6 +2,7 @@ Instructions for using the MineCity 2000 CLI:
 
 To run from VS Code:
   - Use the "Launch CLI" command
+
 To run from command line:
   - Run MineCity2000.exe (Which is included in both `mc2k-release.rar` and `mc2k-release-cli.rar`)
   - Usage: `MineCity2000 <SimCity2000 file> [OPTIONS]`
