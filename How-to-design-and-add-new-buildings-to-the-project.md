@@ -7,7 +7,7 @@
 1. Check the `building_stats.xlsx` file on the project root to see which buildings still need to be added
 - They are ordered by a combination of how often they appear in actual cities and by size. The idea is to create the buildings that are more common and smaller first, to minimize the effort required to fill up the generated cities.
 2. Find the selected building in SCURK (It's much easier than finding it in a city, and also gives you an unobstructed view of it), take a screenshot and paste it into your pixel editor
-3. Prepare 2D sketches of the building from the front, right and top sides. Here are some examples of building sketches: [sketches.zip](https://github.com/jgosar/mine-city-2000/files/11574788/sketches.zip)
+3. Prepare 2D sketches of the building from the front, right and top sides. Here are some examples of building sketches: [sketches.zip](sketches.zip)
 - The most important part here is that every pixel in the sketch must correspond to every pixel of the original building as exactly as possible
 - Sometimes an exact match is not possible and you have to improvise a bit, but you have to try to stick to the original
 - This is how I create the side drawings in MS Paint:
